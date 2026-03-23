@@ -1,0 +1,9 @@
+# Ignore React dependencies
+**/node_modules/
+
+# Ignore .NET build files
+**/bin/
+**/obj/
+
+# Ignore OS specific files
+.DS_Store
